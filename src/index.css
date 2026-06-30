@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F26419;
+  --color-primary-hover: #D84D06;
+  --color-accent-yellow: #F6BD60;
+  --color-accent-yellow-hover: #EAA83E;
+  --color-accent-green: #588157;
+  --color-brand-creme: #FDFBF7;
+  --color-brand-creme-dark: #F5EFEB;
+  --color-brand-slate: #2B2D42;
+
+  --font-nunito: "Nunito", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --animate-float: float 4s ease-in-out infinite;
+  --animate-float-slow: float-slow 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+}
+
+body {
+  background-color: var(--color-brand-creme);
+  color: var(--color-brand-slate);
+  font-family: var(--font-inter);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-nunito);
+}
